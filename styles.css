@@ -1,4 +1,18 @@
-body{
-    background-color: #f0f0f0;
-    color: #333;
+body {
+  background-image: url("/images/background.png");
+  background-repeat: no-repeat;
+  /* background-size: cover; */
+}
+
+.navbar {
+  border-radius: 50px;
+  width: 90vw;
+  height: 63px;
+}
+
+.navbar button {
+    background-color: #FF6C53;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
 }
