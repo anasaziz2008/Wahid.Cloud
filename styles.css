@@ -44,7 +44,7 @@ body {
 }
 
 .service-btn {
-  border: 1px solid white;
+  border: 2px solid white;
   border-radius: 50px;
   cursor: pointer;
 }
@@ -57,3 +57,4 @@ body {
   border-radius: 999px;
   cursor: pointer;
 }
+
