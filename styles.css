@@ -11,8 +11,49 @@ body {
 }
 
 .navbar button {
-    background-color: #FF6C53;
-  border-radius: 50px;
+  background: linear-gradient(to right, #ff7a45, #ff9b63);
+  color: #8b1f00;
+  border-radius: 999px;
   border: none;
+  cursor: pointer;
+}
+
+.content {
+  width: 700px;
+  color: white;
+  margin-left: 140px;
+}
+
+#title {
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.8px;
+}
+
+#heading {
+  font-size: 60px;
+  font-weight: 400;
+  letter-spacing: -0.8px;
+  line-height: 0.875;
+}
+
+#description {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.35;
+}
+
+.service-btn {
+  border: 1px solid white;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.appointment-btn {
+  background: linear-gradient(to right, #ff7a45, #ff9b63);
+  /* background-color: #FF6C53; */
+  color: #8b1f00;
+  border: none;
+  border-radius: 999px;
   cursor: pointer;
 }
