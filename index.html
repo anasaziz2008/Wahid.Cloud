@@ -4,58 +4,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Wahid.Cloud</title>
     <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body>
+<body class="min-h-screen">
 
-    <nav class="navbar bg-white p-2 flex justify-between items-center mx-auto mt-4 shadow-xl">
-        <div class="logo">
-            <img src="/images/logo.png" alt="Wahid.Cloud Logo">
-        </div>
+    <!-- Hero Section -->
+    <section
+        class="hero relative min-h-screen overflow-hidden bg-cover bg-center bg-no-repeat px-5 pt-5 md:px-10 lg:px-20">
 
-        <div>
-            <a href="#" class="px-4 py-2 active">Home</a>
-            <a href="#" class="px-4 py-2">Services</a>
-            <a href="#" class="px-4 py-2">Case Study</a>
-            <a href="#" class="px-4 py-2">Blog</a>
-            <a href="#" class="px-4 py-2">About</a>
-            <a href="#" class="px-4 py-2">Contact</a>
-            <button class="px-6 py-4 ml-6 mr-3">Book Appointment</button>
+        <!-- Navbar -->
+        <nav
+            class="relative z-20 mx-auto flex h-12 w-full max-w-[1680px] items-center justify-between rounded-full bg-[#f5f4f3] px-2 shadow-lg md:h-16 md:px-5">
+            <!-- Logo -->
+            <div>
+                <!-- turn the logo image to fav icon -->
+                <img src="/images/logo.png" alt="Wahid.Cloud Logo" class="h-9 md:h-11">
+            </div>
 
-        </div>
-    </nav>
+            <!-- Desktop Navigation -->
+            <div class="hidden items-center gap-2 lg:flex">
+                <a href="#" class="border-b-2 border-[#ff6c53] px-4 py-5 text-xs text-[#ff6c53]">
+                    Home
+                </a>
+
+                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
+                    Services
+                </a>
+
+                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
+                    Case Studies
+                </a>
+
+                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
+                    Blog
+                </a>
+
+                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
+                    About
+                </a>
+
+                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
+                    Contact
+                </a>
+
+                <button
+                    class="ml-5 rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-10 py-4 text-xs font-medium text-[#74301e] shadow-md">
+                    Book Appointment
+                </button>
+            </div>
+
+            <!-- Mobile Hamburger -->
+            <button id="menuBtn" class="flex flex-col gap-1.5 p-3 lg:hidden" aria-label="Open menu">
+                <span class="h-0.5 w-5 bg-[#29436b]"></span>
+                <span class="h-0.5 w-5 bg-[#29436b]"></span>
+                <span class="h-0.5 w-5 bg-[#29436b]"></span>
+            </button>
+        </nav>
 
 
-    <div class="flex">
+        <!-- Mobile Menu -->
+        <div id="mobileMenu"
+            class="absolute top-20 right-5 z-30 hidden w-[210px] rounded-[28px] bg-[#f5f4f3] px-8 py-7 shadow-xl md:right-10 lg:hidden">
+            <div class="flex flex-col gap-5 text-sm font-medium text-[#293d5d]">
 
-        <div class="content text-left mx-6 p-8 mt-8 w-1/2">
-            <p id="title">CLOUD AND DEVOPS ENGINEERING</p>
-            <br>
-            <p id="heading">Reliable infrastructure without building a full platform team.</p>
-            <br>
-            <p id="description">Wahid Cloud helps software teams design, migrate, automate, and operate cloud-native
-                infrastructure across
-                AWS, GCP, Kubernetes, CI/CD, monitoring, and managed cloud environments.</p>
-            <br>
-            <p id="description">We work with technical founders, CTOs, engineering managers, and growing teams that need
-                senior DevOps and
-                cloud support without hiring a full in-house platform team.</p>
+                <a href="#" class="border-b-2 border-[#ff6c53] pb-2 w-fit">
+                    Home
+                </a>
 
-            <div class="mt-8">
-                <button class="px-4 py-2 service-btn">See Services</button>
-                <button class="px-4 py-2 text-white ml-4 appointment-btn">Book a 30-Minute Cloud Discovery Call</button>
+                <a href="#">Services</a>
+                <a href="#">Case Studies</a>
+                <a href="#">Blog</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+
+                <button
+                    class="mt-2 rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] py-3 text-[9px] font-medium text-[#74301e]">
+                    Book Appointment
+                </button>
             </div>
         </div>
 
 
-        <div class="discover w-1/2 mt-auto">
-            <img src="/images/DevOps.png" alt="Discover Image" class="mt-6 ml-6">
-        </div>
+        <!-- Main Content -->
+        <div class="mx-auto flex min-h-[calc(100vh-80px)] max-w-[1680px] flex-col lg:flex-row">
 
-    </div>
+            <!-- Left Content -->
+            <div class="flex w-full flex-col justify-center pt-10 pb-10 lg:w-[62%] lg:pl-20">
+                <p class="mb-2 text-[10px] font-bold tracking-[0.08em] text-[#e8edf5] md:text-sm">
+                    CLOUD AND DEVOPS ENGINEERING
+                </p>
+
+                <h1
+                    class="max-w-[720px] text-[38px] leading-[1.05] font-semibold tracking-tight text-[#f2f2f2] md:text-[55px] xl:text-[68px]">
+                    Reliable infrastructure without building a full platform team.
+                </h1>
+
+                <p class="mt-5 max-w-[670px] text-[12px] leading-relaxed text-[#e5e8ed] md:text-base">
+                    <b>Wahid Cloud</b> helps software teams design, migrate, automate,
+                    and operate cloud-native infrastructure across AWS, GCP,
+                    Kubernetes, CI/CD, monitoring, and managed cloud environments.
+                </p>
+
+                <p class="mt-4 max-w-[670px] text-[12px] leading-relaxed text-[#e5e8ed] md:text-base">
+                    We work with technical founders, CTOs, engineering managers,
+                    and growing teams that need senior DevOps and cloud support
+                    without hiring a full in-house platform team.
+                </p>
+
+
+                <!-- Buttons -->
+                <div class="mt-6 flex flex-wrap gap-3 md:mt-8">
+                    <button
+                        class="rounded-full border border-white px-7 py-3 text-[10px] font-medium text-white md:px-10">
+                        See Services
+                    </button>
+
+                    <button
+                        class="rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] text-[10px] font-medium text-[#74301e] shadow-lg md:px-8 md:text-[16px]">
+                        <span class="hidden md:inline">
+                            Book a 30-Minute Cloud Discovery Call
+                        </span>
+
+                        <span class="md:hidden">
+                            Book Appointment
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Right Side - Desktop Only -->
+            <div class="relative hidden flex-1 lg:block">
+
+                <!-- Cloud + labels wrapper -->
+                <div class="absolute bottom-[40px] left-[0px] w-[500px] h-[400px]">
+
+                    <!-- Main Cloud -->
+                    <img src="./images/Discover.png" alt="Discover"
+                        class="absolute inset-0 z-20 w-full h-full object-contain">
+
+                    <!-- Labels -->
+                    <img src="./images/DevOps.png" alt="DevOps Support and Cloud Operations"
+                        class="absolute left-0 top-0">
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
 
 </body>
 
