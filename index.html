@@ -17,76 +17,104 @@
         class="hero relative min-h-screen overflow-hidden bg-cover bg-center bg-no-repeat px-5 pt-5 md:px-10 lg:px-20">
 
         <!-- Navbar -->
-        <nav
-            class="relative z-20 mx-auto flex h-12 w-full max-w-[1680px] items-center justify-between rounded-full bg-[#f5f4f3] px-2 shadow-lg md:h-16 md:px-5">
-            <!-- Logo -->
-            <div>
-                <!-- turn the logo image to fav icon -->
-                <img src="/images/logo.png" alt="Wahid.Cloud Logo" class="h-9 md:h-11">
-            </div>
+        <header class="px-4 sm:px-6 lg:px-8 pt-3">
+            <nav
+                class="relative mx-auto flex h-14 max-w-[1220px] items-center justify-between rounded-full bg-white px-4 sm:px-6 shadow-[0_4px_14px_rgba(40,100,170,0.20)]">
 
-            <!-- Desktop Navigation -->
-            <div class="hidden items-center gap-2 lg:flex">
-                <a href="#" class="border-b-2 border-[#ff6c53] px-4 py-5 text-xs text-[#ff6c53]">
-                    Home
+                <!-- Logo -->
+                <a href="#" class="flex items-center shrink-0">
+                    <img src="./images/logo.png" alt="Wahid.Cloud" class="h-9 w-auto">
                 </a>
 
-                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
-                    Services
-                </a>
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-1 xl:gap-3">
 
-                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
-                    Case Studies
-                </a>
+                    <a href="index.html"
+                        class="nav-link active px-3 py-2 text-[11px] font-medium text-gray-700 hover:text-[#ff7558]">
+                        Home
+                    </a>
 
-                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
-                    Blog
-                </a>
+                    <a href="services.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Services
+                    </a>
 
-                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
-                    About
-                </a>
+                    <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Case Studies
+                    </a>
 
-                <a href="#" class="px-4 py-5 text-xs text-[#293d5d]">
-                    Contact
-                </a>
+                    <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Blog
+                    </a>
 
-                <button
-                    class="ml-5 rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-10 py-4 text-xs font-medium text-[#74301e] shadow-md">
-                    Book Appointment
+                    <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        About
+                    </a>
+
+                    <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Contact
+                    </a>
+
+                    <a href="#contact"
+                        class="gradient-button ml-4 rounded-full px-7 py-3 text-[10px] font-medium text-[#8b270f] shadow-sm">
+                        Book Appointment
+                    </a>
+                </div>
+
+
+                <!-- Mobile Menu Button -->
+                <button id="menuButton" type="button" class="lg:hidden rounded-lg p-2 text-[#102f73]"
+                    aria-label="Open menu">
+
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16">
+                        </path>
+
+                    </svg>
                 </button>
-            </div>
-
-            <!-- Mobile Hamburger -->
-            <button id="menuBtn" class="flex flex-col gap-1.5 p-3 lg:hidden" aria-label="Open menu">
-                <span class="h-0.5 w-5 bg-[#29436b]"></span>
-                <span class="h-0.5 w-5 bg-[#29436b]"></span>
-                <span class="h-0.5 w-5 bg-[#29436b]"></span>
-            </button>
-        </nav>
 
 
-        <!-- Mobile Menu -->
-        <div id="mobileMenu"
-            class="absolute top-20 right-5 z-30 hidden w-[210px] rounded-[28px] bg-[#f5f4f3] px-8 py-7 shadow-xl md:right-10 lg:hidden">
-            <div class="flex flex-col gap-5 text-sm font-medium text-[#293d5d]">
+                <!-- Mobile Menu -->
+                <div id="mobileMenu"
+                    class="absolute left-0 right-0 top-[64px] z-50 hidden rounded-2xl bg-white p-4 shadow-xl lg:hidden">
 
-                <a href="#" class="border-b-2 border-[#ff6c53] pb-2 w-fit">
-                    Home
-                </a>
+                    <div class="flex flex-col gap-1">
 
-                <a href="#">Services</a>
-                <a href="#">Case Studies</a>
-                <a href="#">Blog</a>
-                <a href="#">About</a>
-                <a href="#">Contact</a>
+                        <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            Home
+                        </a>
 
-                <button
-                    class="mt-2 rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] py-3 text-[9px] font-medium text-[#74301e]">
-                    Book Appointment
-                </button>
-            </div>
-        </div>
+                        <a href="#services" class="rounded-lg bg-gray-50 px-4 py-3 text-sm font-medium text-[#ff7558]">
+                            Services
+                        </a>
+
+                        <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            Case Studies
+                        </a>
+
+                        <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            Blog
+                        </a>
+
+                        <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            About
+                        </a>
+
+                        <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            Contact
+                        </a>
+
+                        <a href="#contact"
+                            class="gradient-button mt-2 rounded-full px-5 py-3 text-center text-sm font-medium text-[#8b270f]">
+                            Book Appointment
+                        </a>
+
+                    </div>
+                </div>
+
+            </nav>
+        </header>
 
 
         <!-- Main Content -->
@@ -160,12 +188,14 @@
 
 
     <script>
-        const menuBtn = document.getElementById("menuBtn");
+
+        const menuButton = document.getElementById("menuButton");
         const mobileMenu = document.getElementById("mobileMenu");
 
-        menuBtn.addEventListener("click", () => {
+        menuButton.addEventListener("click", () => {
             mobileMenu.classList.toggle("hidden");
         });
+
     </script>
 
 </body>
