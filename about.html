@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wahid.Cloud - Services</title>
+    <link rel="stylesheet" href="blog.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+
+<body class="min-h-screen text-[#102f73]">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="px-4 sm:px-6 lg:px-8 pt-3">
+        <nav
+            class="relative mx-auto flex h-14 max-w-[1220px] items-center justify-between rounded-full bg-white px-4 sm:px-6 shadow-[0_4px_14px_rgba(40,100,170,0.20)]">
+
+            <!-- Logo -->
+            <a href="#" class="flex items-center shrink-0">
+                <img src="./images/logo.png" alt="Wahid.Cloud" class="h-9 w-auto">
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden lg:flex items-center gap-1 xl:gap-3">
+
+                <a href="index.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Home
+                </a>
+
+                <a href="services.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Services
+                </a>
+
+                <a href="case-studies.html" class="nav-link  px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Case Studies
+                </a>
+
+                <a href="blog.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Blog
+                </a>
+
+                <a href="about.html"
+                    class="nav-link font-medium active  px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    About
+                </a>
+
+                <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Contact
+                </a>
+
+                <a href="#contact"
+                    class="gradient-button ml-4 rounded-full px-7 py-3 text-[10px] font-medium text-[#8b270f] shadow-sm">
+                    Book Appointment
+                </a>
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+            <button id="menuButton" type="button" class="lg:hidden rounded-lg p-2 text-[#102f73]"
+                aria-label="Open menu">
+
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+
+                </svg>
+            </button>
+
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu"
+                class="absolute left-0 right-0 top-[64px] z-50 hidden rounded-2xl bg-white p-4 shadow-xl lg:hidden">
+
+                <div class="flex flex-col gap-1">
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Home
+                    </a>
+
+                    <a href="services.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Services
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Case Studies
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Blog
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm bg-gray-50 font-medium text-[#ff7558]">
+                        About
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Contact
+                    </a>
+
+                    <a href="#contact"
+                        class="gradient-button mt-2 rounded-full px-5 py-3 text-center text-sm font-medium text-[#8b270f]">
+                        Book Appointment
+                    </a>
+
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+    <main>
+
+        <section class="mx-auto max-w-[1220px] px-6 pb-12 pt-16 sm:px-8 sm:pt-20 lg:px-10 lg:pb-16 lg:pt-24">
+
+            <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-4">
+
+                <!-- Hero Text -->
+                <div class="max-w-[620px]">
+
+                    <p class="mb-3 text-sm font-semibold tracking-wide text-[#2389dc]">
+                        WHO WE HELP
+                    </p>
+
+                    <h1
+                        class="text-4xl font-semibold leading-[0.98] tracking-[-1.5px] text-[#102f73] sm:text-5xl lg:text-[48px] xl:text-[52px]">
+                        Teams that need
+                        <br class="hidden sm:block">
+                        hand-on Cloud and
+                        <br class="hidden sm:block">
+                        DevOps capacity.
+                    </h1>
+
+                    <p class="mt-6 max-w-[500px] text-sm leading-6 text-gray-400 sm:text-[15px]">
+
+                        Wahid Cloud is a cloud and DevOps consultancy focused on helping growing software teams operate
+                        infrastructure with more reliability, clarity, and technical control.
+                    </p>
+
+                </div>
+
+
+                <!-- Hero Image -->
+                <div class="flex justify-center lg:justify-end">
+
+                    <img src="./images/about/Mask group (18).png" alt="Cloud and DevOps infrastructure"
+                        class="w-[280px] max-w-full sm:w-[360px] md:w-[430px] lg:w-[470px] xl:w-[510px]">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+     CORE SERVICES
+     SCREENSHOT 1 ENDS AFTER THIS SECTION
+========================================================= -->
+
+        <section id="services" class="bg-[#f4faff]">
+            <div class="bg-slate-50 min-h-screen py-16 px-4 sm:px-6 lg:px-8 flex justify-center items-center">
+                <!-- Max width set to 6xl for a spacious 4-card spread -->
+                <div class="max-w-6xl w-full">
+                    <!-- 4-Column Grid Component: 1 column on mobile, 2 on tablet, 4 on desktop -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                        <!-- Card 1: Technical Founders -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/about/Mask group (15).png" alt="Technical Founders"
+                                    class="w-full h-40 object-cover" />
+                                <div class="p-5">
+                                    <h3 class="text-base font-semibold text-slate-800 tracking-tight mb-3">
+                                        Technical Founders
+                                    </h3>
+                                    <p class="text-slate-500 text-xs leading-relaxed mb-4">
+                                        You need infrastructure that can support the product without slowing down
+                                        engineering.
+                                    </p>
+                                    <p class="text-slate-500 text-xs leading-relaxed">
+                                        We help you move from ad-hoc cloud setup to a more reliable operating model.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: CTOs -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/about/Mask group (17).png" alt="CTOs"
+                                    class="w-full h-40 object-cover" />
+                                <div class="p-5">
+                                    <h3 class="text-base font-semibold text-slate-800 tracking-tight mb-3">
+                                        CTOs
+                                    </h3>
+                                    <p class="text-slate-500 text-xs leading-relaxed mb-4">
+                                        You need cloud and DevOps execution without distracting your core engineering
+                                        team.
+                                    </p>
+                                    <p class="text-slate-500 text-xs leading-relaxed">
+                                        We help you improve infrastructure, delivery, monitoring, and cloud operations
+                                        with practical senior support.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: Engineering Managers -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/about/Mask group (19).png" alt="Engineering Managers"
+                                    class="w-full h-40 object-cover" />
+                                <div class="p-5">
+                                    <h3 class="text-base font-semibold text-slate-800 tracking-tight mb-3">
+                                        Engineering Managers
+                                    </h3>
+                                    <p class="text-slate-500 text-xs leading-relaxed mb-4">
+                                        Your team is carrying infrastructure work alongside product delivery.
+                                    </p>
+                                    <p class="text-slate-500 text-xs leading-relaxed">
+                                        We help reduce operational drag, improve deployment workflows, and create
+                                        clearer ownership across environments.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Platform Engineering -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/about/Mask group (19).png" alt="Platform Engineering Teams"
+                                    class="w-full h-40 object-cover" />
+                                <div class="p-5">
+                                    <h3 class="text-base font-semibold text-slate-800 tracking-tight mb-3">
+                                        Platform Engineering Teams
+                                    </h3>
+                                    <p class="text-slate-500 text-xs leading-relaxed mb-4">
+                                        You have too much infrastructure work and not enough capacity.
+                                    </p>
+                                    <p class="text-slate-500 text-xs leading-relaxed">
+                                        We can support specific projects, migrations, Kubernetes improvements,
+                                        monitoring setup, or ongoing cloud operations.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <div class="bg-white py-16 px-4 sm:px-6 lg:px-8 flex justify-center items-center">
+            <!-- Content wrapper centered on the page -->
+            <div class="max-w-3xl w-full text-center flex flex-col items-center">
+
+                <!-- Small Category Accent -->
+                <span class="text-xs font-bold tracking-wider text-blue-600 uppercase block mb-3">
+                    ABOUT
+                </span>
+
+                <!-- Main Center-Aligned Heading -->
+                <h2
+                    class="text-3xl sm:text-4xl font-semibold text-slate-900 leading-[1.15] tracking-tight max-w-2xl mb-12">
+                    One Cloud partner for infrastructure, DevOps monitoring, deployment, and operations.
+                </h2>
+
+                <!-- Left-Aligned Paragraph Stack with balanced spacing -->
+                <div class="space-y-6 text-slate-500 text-sm leading-relaxed text-left w-full">
+                    <p>
+                        The name Wahid means "one" and also reflects the founder's name. The idea is simple: one cloud
+                        partner to help teams bring infrastructure, DevOps, monitoring, deployment, and operations into
+                        a more coherent system.
+                    </p>
+                    <p>
+                        We work with teams that need hands-on cloud and DevOps engineering support across AWS, GCP,
+                        Kubernetes, CI/CD, monitoring, migration, and managed cloud operations.
+                    </p>
+                    <p>
+                        Our approach is technical, practical, and problem-first. We do not start by forcing a tool or
+                        platform. We start by understanding the system, the team, the constraints, and the business
+                        goal.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <div class="bg-slate-50 min-h-screen py-12 px-4 sm:px-6 lg:px-8 flex justify-center items-center">
+            <!-- Container with subtle gradient, rounded corners, and soft shadow matching the image -->
+            <div
+                class="max-w-5xl w-full bg-gradient-to-r from-blue-50/50 via-white to-blue-50/40 rounded-3xl border border-slate-100/80 p-6 md:p-8 shadow-sm flex flex-col md:flex-row items-stretch gap-8 md:gap-10">
+
+                <!-- Left Section: Image Box -->
+                <div class="w-full md:w-2/5 flex-shrink-0">
+                    <img src="images/blog/Mask group (12).png" alt="Cloud infrastructure network"
+                        class="w-full h-64 md:h-full min-h-[260px] object-cover rounded-2xl" />
+                </div>
+
+                <!-- Right Section: Content Layer -->
+                <div class="w-full md:w-3/5 flex flex-col justify-between py-1">
+                    <div>
+                        <!-- Small upper accent tracking text -->
+                        <span class="text-[11px] font-semibold tracking-wider text-blue-600 uppercase block mb-1">
+                            Featured Project Note
+                        </span>
+
+                        <!-- Large Heading -->
+                        <h2 class="text-3xl md:text-4xl font-semibold text-slate-900 tracking-tight mb-4">
+                            What We Do Not Do
+                        </h2>
+
+                        <!-- Paragraph Stack -->
+                        <div class="space-y-3 text-slate-500 text-xs leading-relaxed max-w-xl">
+                            <p class="font-medium text-slate-700">
+                                Wahid Cloud is not a SecOps-first consultancy.
+                            </p>
+                            <p>
+                                At this stage, we do not offer penetration testing, formal security audits, compliance
+                                audits, SOC 2 implementation, ISO compliance programs, dedicated SecOps services, or
+                                red-team and offensive security work.
+                            </p>
+                            <p>
+                                We do include practical cloud hygiene where it is part of infrastructure work, such as
+                                IAM review, environment separation, backup checks, monitoring, and operational controls.
+                                But we do not position security audits as a core service.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- CTA Button Layer -->
+                    <div class="mt-6 md:mt-8">
+                        <a href="#"
+                            class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#74301e] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+
+                            Ask About Scope
+
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+        <!-- =========================================================
+     CTA
+========================================================= -->
+
+        <section id="contact" class="bg-[#f4faff]">
+
+            <div
+                class="mx-auto grid max-w-[1200px] items-center gap-8 px-6 py-16 sm:px-8 md:grid-cols-2 lg:px-10 lg:py-20">
+
+                <!-- Illustration -->
+                <div class="flex justify-center md:justify-start">
+
+                    <img src="./images/services/Group.png" alt="Cloud discovery"
+                        class="w-[240px] sm:w-[300px] lg:w-[360px]">
+
+                </div>
+
+
+                <!-- Text -->
+                <div>
+
+                    <p class="text-[12px] font-semibold tracking-wide text-[#3195dc]">
+                        NEXT STEP
+                    </p>
+
+                    <h2
+                        class="mt-1 text-[32px] font-semibold leading-[0.95] tracking-[-1.5px] text-[#102f73] sm:text-[38px] lg:text-[42px]">
+
+                        Working through
+                        <br class="hidden sm:block">
+
+                        a similar problem?
+                        <br class="hidden sm:block">
+
+                        without hiring a full
+                        <br class="hidden sm:block">
+
+                        platform team?
+
+                    </h2>
+
+                    <p class="mt-5 max-w-[520px] text-[11px] leading-5 text-gray-400 sm:text-xs">
+
+                        Book a 30-minute cloud discovery call to talk through your infrastructure and what a good
+                        outcome looks like.
+
+                    </p>
+
+                    <a href="#"
+                        class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#74301e] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+
+                        Book a 30-Minute Cloud Discovery Call
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= MOBILE MENU JS ================= -->
+    <script>
+
+        const menuButton = document.getElementById("menuButton");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuButton.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+    </script>
+
+</body>
+
+</html>
