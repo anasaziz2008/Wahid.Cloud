@@ -22,6 +22,7 @@ body {
   background: #ff7558;
 }
 
-.gradient-button {
-  background: linear-gradient(90deg, #ff7158, #ff995f);
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(43, 117, 190, 0.18);
 }
