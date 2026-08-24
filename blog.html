@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wahid.Cloud - Services</title>
+    <link rel="stylesheet" href="blog.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+
+<body class="min-h-screen text-[#102f73]">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="px-4 sm:px-6 lg:px-8 pt-3">
+        <nav
+            class="relative mx-auto flex h-14 max-w-[1220px] items-center justify-between rounded-full bg-white px-4 sm:px-6 shadow-[0_4px_14px_rgba(40,100,170,0.20)]">
+
+            <!-- Logo -->
+            <a href="#" class="flex items-center shrink-0">
+                <img src="./images/logo.png" alt="Wahid.Cloud" class="h-9 w-auto">
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden lg:flex items-center gap-1 xl:gap-3">
+
+                <a href="index.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Home
+                </a>
+
+                <a href="services.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Services
+                </a>
+
+                <a href="case-studies.html" class="nav-link  px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Case Studies
+                </a>
+
+                <a href="#"
+                    class="nav-link font-medium active px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Blog
+                </a>
+
+                <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    About
+                </a>
+
+                <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Contact
+                </a>
+
+                <a href="#contact"
+                    class="gradient-button ml-4 rounded-full px-7 py-3 text-[10px] font-medium text-[#8b270f] shadow-sm">
+                    Book Appointment
+                </a>
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+            <button id="menuButton" type="button" class="lg:hidden rounded-lg p-2 text-[#102f73]"
+                aria-label="Open menu">
+
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+
+                </svg>
+            </button>
+
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu"
+                class="absolute left-0 right-0 top-[64px] z-50 hidden rounded-2xl bg-white p-4 shadow-xl lg:hidden">
+
+                <div class="flex flex-col gap-1">
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Home
+                    </a>
+
+                    <a href="#services" class="rounded-lg bg-gray-50 px-4 py-3 text-sm font-medium text-[#ff7558]">
+                        Services
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Case Studies
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Blog
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        About
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Contact
+                    </a>
+
+                    <a href="#contact"
+                        class="gradient-button mt-2 rounded-full px-5 py-3 text-center text-sm font-medium text-[#8b270f]">
+                        Book Appointment
+                    </a>
+
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+    <main>
+
+        <section class="mx-auto max-w-[1220px] px-6 pb-12 pt-16 sm:px-8 sm:pt-20 lg:px-10 lg:pb-16 lg:pt-24">
+
+            <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-4">
+
+                <!-- Hero Text -->
+                <div class="max-w-[620px]">
+
+                    <p class="mb-3 text-sm font-semibold tracking-wide text-[#2389dc]">
+                        FEATURED PROJECT NOTE
+                    </p>
+
+                    <h1
+                        class="text-4xl font-semibold leading-[0.98] tracking-[-1.5px] text-[#102f73] sm:text-5xl lg:text-[48px] xl:text-[52px]">
+                        Building a cloud
+                        <br class="hidden sm:block">
+                        foundation that stays
+                        <br class="hidden sm:block">
+                        understandable
+                    </h1>
+
+                    <p class="mt-6 max-w-[500px] text-sm leading-6 text-gray-400 sm:text-[15px]">
+
+                        A practical case-study format for explaining the starting point, infrastructure choices, rollout
+                        path, and operational lessons from cloud work.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Hero Image -->
+                <div class="flex justify-center lg:justify-end">
+
+                    <img src="./images/blog/Mask group (12).png" alt="Cloud and DevOps infrastructure"
+                        class="w-[280px] max-w-full sm:w-[360px] md:w-[430px] lg:w-[470px] xl:w-[510px]">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================================
+     CORE SERVICES
+     SCREENSHOT 1 ENDS AFTER THIS SECTION
+========================================================= -->
+
+        <section id="services" class="bg-[#f4faff]">
+
+            <!-- <div class="mx-auto max-w-[1200px] px-6 py-16 sm:px-8 lg:px-10">
+
+               
+
+
+            </div> -->
+            <div class="bg-slate-50 min-h-screen py-12 px-4 sm:px-6 lg:px-8 flex justify-center items-center">
+                <div class="max-w-7xl w-full">
+                    <!-- Responsive Grid Component -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                        <!-- Card 1 -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between p-1 transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/blog/Mask group (6).png" alt="Cloud foundation"
+                                    class="w-full h-48 object-cover rounded-t-xl" />
+                                <div class="p-6 pb-4">
+                                    <h3
+                                        class="text-xl font-semibold text-slate-800 leading-snug tracking-tight mb-3 hover:text-blue-600 cursor-pointer">
+                                        Building a cost-aware cloud foundation
+                                    </h3>
+                                    <p class="text-slate-500 text-sm leading-relaxed">
+                                        How to make early cloud decisions easier to review, operate, and improve.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <a href="#"
+                                    class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#FFF] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+                                    Read the Note
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between p-1 transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/blog/Mask group (7).png" alt="DevOps delivery"
+                                    class="w-full h-48 object-cover rounded-t-xl" />
+                                <div class="p-6 pb-4">
+                                    <h3
+                                        class="text-xl font-semibold text-slate-800 leading-snug tracking-tight mb-3 hover:text-blue-600 cursor-pointer">
+                                        What reliable DevOps delivery needs
+                                    </h3>
+                                    <p class="text-slate-500 text-sm leading-relaxed">
+                                        Deployment paths, permissions, monitoring, and feedback loops that help teams
+                                        operate safely.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <a href="#"
+                                    class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#FFF] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+                                    Read the Note
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between p-1 transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/blog/Mask group (8).png" alt="CloudOps routines"
+                                    class="w-full h-48 object-cover rounded-t-xl" />
+                                <div class="p-6 pb-4">
+                                    <h3
+                                        class="text-xl font-semibold text-slate-800 leading-snug tracking-tight mb-3 hover:text-blue-600 cursor-pointer">
+                                        Reducing manual operations with CloudOps routines
+                                    </h3>
+                                    <p class="text-slate-500 text-sm leading-relaxed">
+                                        A delivery note on finding repeated infrastructure work and replacing it with
+                                        clear operational routines.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <a href="#"
+                                    class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#FFF] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+                                    Read the Note
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between p-1 transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/blog/Mask group (9).png" alt="Cloud migration checklist"
+                                    class="w-full h-48 object-cover rounded-t-xl" />
+                                <div class="p-6 pb-4">
+                                    <h3
+                                        class="text-xl font-semibold text-slate-800 leading-snug tracking-tight mb-3 hover:text-blue-600 cursor-pointer">
+                                        A small-team checklist for cloud migration
+                                    </h3>
+                                    <p class="text-slate-500 text-sm leading-relaxed">
+                                        Questions to answer before moving workloads, data, and delivery paths.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <a href="#"
+                                    class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#FFF] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+                                    Read the Note
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between p-1 transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/blog/Mask group (10).png" alt="Observability dashboard"
+                                    class="w-full h-48 object-cover rounded-t-xl" />
+                                <div class="p-6 pb-4">
+                                    <h3
+                                        class="text-xl font-semibold text-slate-800 leading-snug tracking-tight mb-3 hover:text-blue-600 cursor-pointer">
+                                        Improving release confidence with simple observability
+                                    </h3>
+                                    <p class="text-slate-500 text-sm leading-relaxed">
+                                        How basic dashboards and alerts can reduce guesswork during launch.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <a href="#"
+                                    class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#FFF] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+                                    Read the Note
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div
+                            class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden flex flex-col justify-between p-1 transition-all duration-300 hover:shadow-md">
+                            <div>
+                                <img src="./images/blog/Mask group (11).png" alt="Documentation"
+                                    class="w-full h-48 object-cover rounded-t-xl" />
+                                <div class="p-6 pb-4">
+                                    <h3
+                                        class="text-xl font-semibold text-slate-800 leading-snug tracking-tight mb-3 hover:text-blue-600 cursor-pointer">
+                                        Why clear documentation beats extra process
+                                    </h3>
+                                    <p class="text-slate-500 text-sm leading-relaxed">
+                                        Short notes on decisions, ownership, and the handoff work teams actually need.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="p-6 pt-0">
+                                <a href="#"
+                                    class="inline-block bg-[#ff7a53] hover:bg-[#e05f38] text-white text-xs font-medium px-5 py-2.5 rounded-full transition-colors duration-200">
+                                    Read the Note
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+
+
+
+
+        <!-- =========================================================
+     CTA
+========================================================= -->
+
+        <section id="contact" class="bg-[#f4faff]">
+
+            <div
+                class="mx-auto grid max-w-[1200px] items-center gap-8 px-6 py-16 sm:px-8 md:grid-cols-2 lg:px-10 lg:py-20">
+
+                <!-- Illustration -->
+                <div class="flex justify-center md:justify-start">
+
+                    <img src="./images/services/Group.png" alt="Cloud discovery"
+                        class="w-[240px] sm:w-[300px] lg:w-[360px]">
+
+                </div>
+
+
+                <!-- Text -->
+                <div>
+
+                    <p class="text-[12px] font-semibold tracking-wide text-[#3195dc]">
+                        NEXT STEP
+                    </p>
+
+                    <h2
+                        class="mt-1 text-[32px] font-semibold leading-[0.95] tracking-[-1.5px] text-[#102f73] sm:text-[38px] lg:text-[42px]">
+
+                        Working through
+                        <br class="hidden sm:block">
+
+                        a similar problem?
+                        <br class="hidden sm:block">
+
+                        without hiring a full
+                        <br class="hidden sm:block">
+
+                        platform team?
+
+                    </h2>
+
+                    <p class="mt-5 max-w-[520px] text-[11px] leading-5 text-gray-400 sm:text-xs">
+
+                        Book a 30-minute cloud discovery call to talk through your infrastructure and what a good
+                        outcome looks like.
+
+                    </p>
+
+                    <a href="#"
+                        class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#74301e] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+
+                        Book a 30-Minute Cloud Discovery Call
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= MOBILE MENU JS ================= -->
+    <script>
+
+        const menuButton = document.getElementById("menuButton");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuButton.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+    </script>
+
+</body>
+
+</html>
