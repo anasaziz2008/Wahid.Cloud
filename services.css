@@ -2,6 +2,11 @@ html {
   scroll-behavior: smooth;
 }
 
+@font-face {
+  font-family: "TT Hoves Pro Trial";
+  src: url("./fonts/TTHovesProTrial-Regular.woff2") format("woff2");
+}
+
 body {
   background: #f7fbff;
 }
