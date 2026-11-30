@@ -1,0 +1,38 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
+  background-image: url("/images/background.png");
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -13px;
+  width: 16px;
+  height: 3px;
+  border-radius: 999px;
+  background: #ff7558;
+}
+
+.gradient-button {
+  background: linear-gradient(90deg, #ff7158, #ff995f);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    width: 100%;
+    min-height: 100vh;
+
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+  }
+}

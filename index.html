@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wahid.Cloud</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="min-h-screen">
+
+    <!-- Hero Section -->
+    <section
+        class="hero relative min-h-screen overflow-hidden bg-cover bg-center bg-no-repeat px-5 pt-5 md:px-10 lg:px-20">
+
+        <!-- Navbar -->
+        <header class="fixed top-3 left-0 right-0 z-50 px-4 sm:px-6 lg:px-8">
+            <nav
+                class="relative mx-auto flex h-14 max-w-[1220px] items-center justify-between rounded-full bg-white px-4 sm:px-6 shadow-[0_4px_14px_rgba(40,100,170,0.20)]">
+
+                <!-- Logo -->
+                <a href="#" class="flex items-center shrink-0">
+                    <img src="./images/logo.png" alt="Wahid.Cloud" class="h-9 w-auto">
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-1 xl:gap-3">
+
+                    <a href="index.html"
+                        class="nav-link active px-3 py-2 text-[11px] font-medium text-gray-700 hover:text-[#ff7558]">
+                        Home
+                    </a>
+
+                    <a href="services.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Services
+                    </a>
+
+                    <a href="case-studies.html"
+                        class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Case Studies
+                    </a>
+
+                    <a href="blog.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Blog
+                    </a>
+
+                    <a href="about.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        About
+                    </a>
+
+                    <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                        Contact
+                    </a>
+
+                    <a href="#contact"
+                        class="gradient-button ml-4 rounded-full px-7 py-3 text-[10px] font-medium text-[#8b270f] shadow-sm">
+                        Book Appointment
+                    </a>
+                </div>
+
+
+                <!-- Mobile Menu Button -->
+                <button id="menuButton" type="button" class="lg:hidden rounded-lg p-2 text-[#102f73]"
+                    aria-label="Open menu">
+
+                    <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16">
+                        </path>
+
+                    </svg>
+                </button>
+
+
+                <!-- Mobile Menu -->
+                <div id="mobileMenu"
+                    class="absolute left-0 right-0 top-[64px] z-50 hidden rounded-2xl bg-white p-4 shadow-xl lg:hidden">
+
+                    <div class="flex flex-col gap-1">
+
+                        <a href="index.html" class="rounded-lg px-4 py-3 text-sm bg-gray-50 font-medium text-[#ff7558]">
+                            Home
+                        </a>
+
+                        <a href="services.html" class="rounded-lg hover:bg-gray-50 px-4 py-3 text-sm ">
+                            Services
+                        </a>
+
+                        <a href="case-studies.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            Case Studies
+                        </a>
+
+                        <a href="blog.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            Blog
+                        </a>
+
+                        <a href="about.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            About
+                        </a>
+
+                        <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                            Contact
+                        </a>
+
+                        <a href="#contact"
+                            class="gradient-button mt-2 rounded-full px-5 py-3 text-center text-sm font-medium text-[#8b270f]">
+                            Book Appointment
+                        </a>
+
+                    </div>
+                </div>
+
+            </nav>
+        </header>
+
+
+        <!-- Main Content -->
+        <div class="mx-auto flex min-h-[calc(100vh-80px)] max-w-[1680px] flex-col lg:flex-row">
+
+            <!-- Left Content -->
+            <div class="flex w-full flex-col justify-center pt-10 pb-10 lg:w-[62%] xl:pl-20">
+                <p class="mb-2 text-[10px] font-bold tracking-[0.08em] text-[#e8edf5] md:text-sm">
+                    CLOUD AND DEVOPS ENGINEERING
+                </p>
+
+                <h1
+                    class="max-w-[720px] text-[38px] leading-[1.05] font-semibold tracking-tight text-[#f2f2f2] md:text-[55px] xl:text-[68px]">
+                    Reliable infrastructure without building a full platform team.
+                </h1>
+
+                <p class="mt-5 max-w-[670px] text-[12px] leading-relaxed text-[#e5e8ed] md:text-base">
+                    <b>Wahid Cloud</b> helps software teams design, migrate, automate,
+                    and operate cloud-native infrastructure across AWS, GCP,
+                    Kubernetes, CI/CD, monitoring, and managed cloud environments.
+                </p>
+
+                <p class="mt-4 max-w-[670px] text-[12px] leading-relaxed text-[#e5e8ed] md:text-base">
+                    We work with technical founders, CTOs, engineering managers,
+                    and growing teams that need senior DevOps and cloud support
+                    without hiring a full in-house platform team.
+                </p>
+
+
+                <!-- Buttons -->
+                <div class="mt-6 flex flex-wrap gap-3 md:mt-8">
+                    <button
+                        class="rounded-full border border-white px-7 py-3 text-[10px] font-medium text-white md:px-10">
+                        See Services
+                    </button>
+
+                    <button
+                        class="rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] text-[10px] font-medium text-[#74301e] shadow-lg md:px-8 md:text-[16px]">
+                        <span class="hidden md:inline">
+                            Book a 30-Minute Cloud Discovery Call
+                        </span>
+
+                        <span class="md:hidden">
+                            Book Appointment
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+
+            <!-- Right Side - Desktop Only -->
+            <div class="relative hidden flex-1 lg:block">
+
+                <!-- Cloud + labels wrapper -->
+                <div class="absolute bottom-[40px] left-[0px] w-[500px] h-[400px]">
+
+                    <!-- Main Cloud -->
+                    <img src="./images/Discover.png" alt="Discover"
+                        class="absolute inset-0 z-20 w-full h-full object-contain">
+
+                    <!-- Labels -->
+                    <img src="./images/DevOps.png" alt="DevOps Support and Cloud Operations"
+                        class="absolute left-0 top-0">
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <script>
+
+        const menuButton = document.getElementById("menuButton");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuButton.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+    </script>
+
+</body>
+
+</html>
