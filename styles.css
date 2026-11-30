@@ -1,60 +1,38 @@
-body {
+html {
+  scroll-behavior: smooth;
+}
+
+.hero {
   background-image: url("/images/background.png");
-  background-repeat: no-repeat;
-  /* background-size: cover; */
 }
 
-.navbar {
-  border-radius: 50px;
-  width: 90vw;
-  height: 63px;
+.nav-link {
+  position: relative;
 }
 
-.navbar button {
-  background: linear-gradient(to right, #ff7a45, #ff9b63);
-  color: #8b1f00;
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -13px;
+  width: 16px;
+  height: 3px;
   border-radius: 999px;
-  border: none;
-  cursor: pointer;
+  background: #ff7558;
 }
 
-.content {
-  width: 700px;
-  color: white;
-  margin-left: 140px;
+.gradient-button {
+  background: linear-gradient(90deg, #ff7158, #ff995f);
 }
 
-#title {
-  font-size: 20px;
-  font-weight: 400;
-  letter-spacing: -0.8px;
-}
+@media (max-width: 768px) {
+  .hero {
+    width: 100%;
+    min-height: 100vh;
 
-#heading {
-  font-size: 60px;
-  font-weight: 400;
-  letter-spacing: -0.8px;
-  line-height: 0.875;
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+  }
 }
-
-#description {
-  font-size: 20px;
-  font-weight: 400;
-  line-height: 1.35;
-}
-
-.service-btn {
-  border: 2px solid white;
-  border-radius: 50px;
-  cursor: pointer;
-}
-
-.appointment-btn {
-  background: linear-gradient(to right, #ff7a45, #ff9b63);
-  /* background-color: #FF6C53; */
-  color: #8b1f00;
-  border: none;
-  border-radius: 999px;
-  cursor: pointer;
-}
-

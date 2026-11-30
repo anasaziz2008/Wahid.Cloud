@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Wahid.Cloud - Case Studies</title>
+    <link rel="stylesheet" href="case-studies.css">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+
+<body class="min-h-screen text-[#102f73]">
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="fixed top-3 left-0 right-0 z-50 px-4 sm:px-6 lg:px-8">
+        <nav
+            class="relative mx-auto flex h-14 max-w-[1220px] items-center justify-between rounded-full bg-white px-4 sm:px-6 shadow-[0_4px_14px_rgba(40,100,170,0.20)]">
+
+            <!-- Logo -->
+            <a href="#" class="flex items-center shrink-0">
+                <img src="./images/logo.png" alt="Wahid.Cloud" class="h-9 w-auto">
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="hidden lg:flex items-center gap-1 xl:gap-3">
+
+                <a href="index.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Home
+                </a>
+
+                <a href="services.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Services
+                </a>
+
+                <a href="case-studies.html"
+                    class="nav-link active px-3  font-medium py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Case Studies
+                </a>
+
+                <a href="blog.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Blog
+                </a>
+
+                <a href="about.html" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    About
+                </a>
+
+                <a href="#" class="nav-link px-3 py-2 text-[11px] text-gray-700 hover:text-[#ff7558]">
+                    Contact
+                </a>
+
+                <a href="#contact"
+                    class="gradient-button ml-4 rounded-full px-7 py-3 text-[10px] font-medium text-[#8b270f] shadow-sm">
+                    Book Appointment
+                </a>
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+            <button id="menuButton" type="button" class="lg:hidden rounded-lg p-2 text-[#102f73]"
+                aria-label="Open menu">
+
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+
+                </svg>
+            </button>
+
+
+            <!-- Mobile Menu -->
+            <div id="mobileMenu"
+                class="absolute left-0 right-0 top-[64px] z-50 hidden rounded-2xl bg-white p-4 shadow-xl lg:hidden">
+
+                <div class="flex flex-col gap-1">
+
+                    <a href="index.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Home
+                    </a>
+
+                    <a href="services.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Services
+                    </a>
+
+                    <a href="case-studies.html"
+                        class="rounded-lg px-4 py-3 text-sm bg-gray-50 font-medium text-[#ff7558]">
+                        Case Studies
+                    </a>
+
+                    <a href="blog.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Blog
+                    </a>
+
+                    <a href="about.html" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        About
+                    </a>
+
+                    <a href="#" class="rounded-lg px-4 py-3 text-sm text-gray-700 hover:bg-gray-50">
+                        Contact
+                    </a>
+
+                    <a href="#contact"
+                        class="gradient-button mt-2 rounded-full px-5 py-3 text-center text-sm font-medium text-[#8b270f]">
+                        Book Appointment
+                    </a>
+
+                </div>
+            </div>
+
+        </nav>
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+    <main>
+
+        <section class="mx-auto max-w-[1220px] px-6 pb-12 pt-16 sm:px-8 sm:pt-20 lg:px-10 lg:pb-16 lg:pt-24">
+
+            <div class="grid items-center gap-10 lg:grid-cols-2 lg:gap-4">
+
+                <!-- Hero Text -->
+                <div class="max-w-[620px]">
+
+                    <p class="mb-3 text-sm font-semibold tracking-wide text-[#2389dc]">
+                        CASE STUDIES
+                    </p>
+
+                    <h1
+                        class="text-4xl font-semibold leading-[0.98] tracking-[-1.5px] text-[#102f73] sm:text-5xl lg:text-[48px] xl:text-[52px]">
+                        Cloud and DevOps
+                        <br class="hidden sm:block">
+                        project notes from
+                        <br class="hidden sm:block">
+                        wahid.cloud
+                    </h1>
+
+                    <p class="mt-6 max-w-[500px] text-sm leading-6 text-gray-400 sm:text-[15px]">
+
+                        A blog-style home for cloud migration notes, Kubernetes operations, CloudOps lessons, and
+                        practical writing about DevOps delivery.
+
+                    </p>
+
+                </div>
+
+
+                <!-- Hero Image -->
+                <div class="flex justify-center lg:justify-end">
+
+                    <img src="./images/case-studies/hero.png" alt="Cloud and DevOps infrastructure"
+                        class="w-[280px] max-w-full sm:w-[360px] md:w-[430px] lg:w-[470px] xl:w-[510px]">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="services" class="bg-[#f4faff]">
+
+            <div class="mx-auto max-w-[1200px] px-6 py-16 sm:px-8 lg:px-10">
+
+                <!-- Four Service Cards -->
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+
+
+                    <!-- DevOps -->
+                    <div
+                        class="min-h-[350px] rounded-[18px] bg-gradient-to-b from-[#e8f6ff] to-[#f7fcff] px-6 pb-6 pt-5 shadow-[0_5px_10px_rgba(55,130,190,0.16)] transition duration-300 hover:-translate-y-1">
+
+                        <div class="flex h-[125px] items-center justify-center">
+                            <img src="./images/case-studies/cloud-migration.png" alt="Cloud Migration"
+                                class="h-[110px] w-auto object-contain">
+                        </div>
+
+                        <h3
+                            class="relative inline-block text-[16px] font-semibold leading-5 text-[#102f73] after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-1/4 after:bg-[#ff6d54]">
+
+                            Cloud Management and CloudOps
+
+                        </h3>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            Operate cloud infrastructure with better visibility,
+                            discipline, and reliability.
+                        </p>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            We help teams manage cloud environments after deployment,
+                            including monitoring, backups, alerts, cost visibility,
+                            and operational hygiene.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Cloud Migration -->
+                    <div
+                        class="min-h-[350px] rounded-[18px] bg-gradient-to-b from-[#e8f6ff] to-[#f7fcff] px-6 pb-6 pt-5 shadow-[0_5px_10px_rgba(55,130,190,0.16)] transition duration-300 hover:-translate-y-1">
+
+                        <div class="flex h-[125px] items-center justify-center">
+                            <img src="./images/case-studies/kubernetes.png" alt="Cloud Migration"
+                                class="h-[110px] w-auto object-contain">
+                        </div>
+
+                        <h3
+                            class="relative inline-block text-[16px] font-semibold leading-5 text-[#102f73] after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-1/4 after:bg-[#ff6d54]">
+
+                            Cloud Management and CloudOps
+
+                        </h3>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            Operate cloud infrastructure with better visibility,
+                            discipline, and reliability.
+                        </p>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            We help teams manage cloud environments after deployment,
+                            including monitoring, backups, alerts, cost visibility,
+                            and operational hygiene.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Cloud Management -->
+                    <div
+                        class="min-h-[350px] rounded-[18px] bg-gradient-to-b from-[#e8f6ff] to-[#f7fcff] px-6 pb-6 pt-5 shadow-[0_5px_10px_rgba(55,130,190,0.16)] transition duration-300 hover:-translate-y-1">
+
+                        <div class="flex h-[125px] items-center justify-center">
+                            <img src="./images/case-studies/cloudOps.png" alt="Cloud Migration"
+                                class="h-[110px] w-auto object-contain">
+                        </div>
+
+                        <h3
+                            class="relative inline-block text-[16px] font-semibold leading-5 text-[#102f73] after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-1/4 after:bg-[#ff6d54]">
+
+                            Cloud Management and CloudOps
+
+                        </h3>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            Operate cloud infrastructure with better visibility,
+                            discipline, and reliability.
+                        </p>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            We help teams manage cloud environments after deployment,
+                            including monitoring, backups, alerts, cost visibility,
+                            and operational hygiene.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Kubernetes -->
+                    <div
+                        class="min-h-[350px] rounded-[18px] bg-gradient-to-b from-[#e8f6ff] to-[#f7fcff] px-6 pb-6 pt-5 shadow-[0_5px_10px_rgba(55,130,190,0.16)] transition duration-300 hover:-translate-y-1">
+
+                        <div class="flex h-[125px] items-center justify-center">
+                            <img src="./images/case-studies/devOps.png" alt="Cloud Migration"
+                                class="h-[110px] w-auto object-contain">
+                        </div>
+
+                        <h3
+                            class="relative inline-block text-[16px] font-semibold leading-5 text-[#102f73] after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-1/4 after:bg-[#ff6d54]">
+
+                            Cloud Management and CloudOps
+
+                        </h3>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            Operate cloud infrastructure with better visibility,
+                            discipline, and reliability.
+                        </p>
+
+                        <p class="mt-3 text-[13px] leading-[1.35] text-gray-500 font-['TT_Hoves_Pro_Trial']">
+                            We help teams manage cloud environments after deployment,
+                            including monitoring, backups, alerts, cost visibility,
+                            and operational hygiene.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="contact" class="bg-[#f4faff]">
+
+            <div
+                class="mx-auto grid max-w-[1200px] items-center gap-8 px-6 py-16 sm:px-8 md:grid-cols-2 lg:px-10 lg:py-20">
+
+                <!-- Illustration -->
+                <div class="flex justify-center md:justify-start">
+
+                    <img src="./images/services/Group.png" alt="Cloud discovery"
+                        class="w-[240px] sm:w-[300px] lg:w-[360px]">
+
+                </div>
+
+
+                <!-- Text -->
+                <div>
+
+                    <p class="text-[12px] font-semibold tracking-wide text-[#3195dc]">
+                        NEXT STEP
+                    </p>
+
+                    <h2
+                        class="mt-1 text-[32px] font-semibold leading-[0.95] tracking-[-1.5px] text-[#102f73] sm:text-[38px] lg:text-[42px]">
+
+                        Working through
+                        <br class="hidden sm:block">
+
+                        a similar problem?
+                        <br class="hidden sm:block">
+
+                        without hiring a full
+                        <br class="hidden sm:block">
+
+                        platform team?
+
+                    </h2>
+
+                    <p class="mt-5 max-w-[520px] text-[11px] leading-5 text-gray-400 sm:text-xs">
+
+                        Book a 30-minute cloud discovery call to talk through your infrastructure and what a good
+                        outcome looks like.
+
+                    </p>
+
+                    <a href="#"
+                        class="mt-6 inline-flex rounded-full bg-gradient-to-r from-[#ff624e] to-[#ff9862] px-6 py-3 text-[10px] font-medium text-[#74301e] shadow-[0_5px_12px_rgba(255,115,85,0.25)]">
+
+                        Book a 30-Minute Cloud Discovery Call
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= MOBILE MENU JS ================= -->
+    <script>
+
+        const menuButton = document.getElementById("menuButton");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuButton.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+
+    </script>
+
+</body>
+
+</html>

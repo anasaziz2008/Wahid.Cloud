@@ -1,0 +1,18 @@
+.gradient-button {
+  background: linear-gradient(90deg, #ff7158, #ff995f);
+}
+.nav-link {
+  position: relative;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -13px;
+  width: 16px;
+  height: 3px;
+  border-radius: 999px;
+  background: #ff7558;
+}
